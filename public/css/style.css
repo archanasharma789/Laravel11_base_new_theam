@@ -1,0 +1,147 @@
+.error {
+    color: red;
+}
+#page-loader {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.75) url(../images/loader.gif) no-repeat center center;
+    z-index: 10000;
+}
+
+.all-btn{
+    background-color: #3e41ee !important;
+    border: 1px solid #3e41ee !important;
+    color: #fff !important;
+     padding: 6px 15px !important;
+}
+.all-btntwo{
+    background-color: #64748b !important;
+    border: 1px solid #64748b !important;
+    color: #fff !important;
+     padding: 6px 15px !important;
+}
+.btnn {
+    padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+    background-color: #3e41ee !important;
+    border: 1px solid #3e41ee !important;
+    color: #fff !important;
+}
+.btnn2  {
+    padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+}
+button#updateRole {
+    padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+    background-color: #3e41ee !important;
+    border: 1px solid #3e41ee !important;
+    color: #fff !important;
+}
+button#updateRole:hover {
+    background-color: #3e41ee !important;
+    color: #fff !important;
+}
+button.btn.btn-sm.btn-outline-secondary.dropdown-toggle {
+    padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+}
+.pagnationn svg {
+    width: 20px; 
+}
+.pagnationn .flex.gap-2.items-center.justify-between.sm\:hidden {
+    display: none;
+}
+.pagnationn .hidden.sm\:flex-1.sm\:flex.sm\:gap-2.sm\:items-center.sm\:justify-between {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+.pagnationn a {
+    text-decoration: none;
+    color: black;
+    margin-left: -4px;
+    padding: 5px 8px 5px 8px !important;
+}
+.pagination .page-item.active .page-link {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: #fff;
+    padding: 5px 9px;
+}
+.mt-3.pagnationn {
+    padding: 0 10px;
+}
+li.page-item.disabled {
+    padding: 0px !important;
+}
+.pagination .page-item.disabled .page-link {
+    color: var(--bs-secondary);
+    background-color: var(--bs-light);
+    border-color: var(--bs-border-color);
+    padding: 5px 8px 5px 10px !important;
+}
+.details-area {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.labbel-text {
+    display: flex;
+    justify-content: start;
+    gap: 100px;
+    margin-bottom: 0px !important;
+}
+.labbel-text p {
+    margin-top: 12px;
+}
+.Details-btn a {
+     padding: 6px 15px !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    background-color: #3e41ee !important;
+     border: none;
+    color: #fff;
+}
+button#updatePRole {
+    padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+    background-color: #3e41ee !important;
+    border: 1px solid #3e41ee !important;
+    color: #fff !important;
+}
+button#updateAssignRole{
+     padding: .125rem .25rem !important;
+    font-size: .75rem !important;
+    line-height: 1.5 !important;
+    border-radius: .15rem !important;
+    background-color: #3e41ee !important;
+    border: 1px solid #3e41ee !important;
+    color: #fff !important;
+}
+li.list-group-item.profilee-area {
+    display: flex;
+    justify-content: space-between;
+}
+.change-password {
+    padding: 6px 20px !important;
+}
+
+.update-data {
+    padding: 6px 20px !important;
+}
