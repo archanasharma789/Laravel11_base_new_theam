@@ -2,7 +2,7 @@
     <div class="container-fluid">
         <div class="row">
             <div class="col-md-6">
-                <p class="mb-0 text-muted">© 2026 Admin Base</p>
+                <p class="mb-0 text-muted">© {{date('Y')}} Admin Base</p>
             </div>
         </div>
     </div>
@@ -18,5 +18,10 @@
       var last = "{{url('/')}}/admin/" + filename;
       var currentLink = $('a[href="' + last + '"]');
       currentLink.addClass("active");
+    });
+    $(document).ready(function() {
+        ClassicEditor
+        .create(document.querySelector('#description'))
+        .catch(error => console.error(error));
     });
 </script>

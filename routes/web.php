@@ -7,6 +7,7 @@ use App\Http\Controllers\admin\PermissionController;
 use App\Http\Controllers\admin\RoleController;
 use App\Http\Controllers\admin\RolePermissionController;
 use App\Http\Controllers\admin\AssignRoleController;
+use App\Http\Controllers\admin\PolicyTermsController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -31,10 +32,20 @@ Route::group(['prefix' => 'admin'], function () {
         Route::get('user-edit', [UserRegisterController::class, 'editUser'])->name('edit.user.data');
         Route::post('user-update-data', [UserRegisterController::class, 'updateUserData'])->name('update.user.data');
         Route::get('user-search', [UserRegisterController::class, 'filter'])->name('user.search');
-        Route::get('user-remove', [UserRegisterController::class, 'UserRemove'])->name('user.remove');
+        Route::get('user-remove', [UserRegisterController::class, 'userRemove'])->name('user.remove');
         Route::post('forget-password', [UserRegisterController::class, 'submitForgetPasswordForm'])->name('forget.password.post'); 
         Route::get('reset-password/{token}/{email}', [UserRegisterController::class, 'showResetPasswordForm'])->name('reset.password.get');
         Route::post('reset-password', [UserRegisterController::class, 'submitResetPasswordForm'])->name('reset.password.post');
+
+
+        //******************************************Policy & Terms & Contact*********************************************//
+        Route::get('policy', [PolicyTermsController::class, 'viewPolicy'])->name('view-policy');
+        Route::post('policy-add', [PolicyTermsController::class, 'addPolicy'])->name('policy.add');
+        Route::get('policy-remove', [PolicyTermsController::class, 'policyRemove'])->name('policy.remove');
+        Route::get('policy-edit', [PolicyTermsController::class, 'editPolicy'])->name('edit.policy.data');
+        Route::post('policy-update-data', [PolicyTermsController::class, 'updatePolicyData'])->name('policy.update.data');
+        Route::get('policy-search', [PolicyTermsController::class, 'filter'])->name('policy.search');
+        Route::get('policy-view-detail/{id}', [PolicyTermsController::class, 'viewDetail'])->name('policy.view.detail');
 
 
         //******************************************Permission*********************************************//

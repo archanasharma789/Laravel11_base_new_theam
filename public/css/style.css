@@ -145,3 +145,8 @@ li.list-group-item.profilee-area {
 .update-data {
     padding: 6px 20px !important;
 }
+
+.ck-editor__editable {
+      min-height: 200px; 
+      background-color:var(--bs-body-bg) !important;
+  }

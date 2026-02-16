@@ -32,13 +32,17 @@
     <link href="https://cdn.jsdelivr.net/npm/select2-bootstrap-5-theme@1.3.0/dist/select2-bootstrap-5-theme.min.css" rel="stylesheet" />
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
 
-    <!-- Styles now in SCSS files -->
+    <!-- ckeditor -->
+    <script src="https://cdn.ckeditor.com/ckeditor5/38.1.0/classic/ckeditor.js"></script>
 
-<script type="module" crossorigin src="{{asset('js/vendor-bootstrap-C9iorZI5.js')}}"></script>
-<script type="module" crossorigin src="{{asset('js/vendor-charts-DGwYAWel.js')}}"></script>
-<script type="module" crossorigin src="{{asset('js/vendor-ui-CflGdlft.js')}}"></script>
-<script type="module" crossorigin src="{{asset('js/main-B24LRf0x.js')}}"></script>
-<script type="module" crossorigin src="{{asset('js/users-DaDyOi2I.js')}}"></script>
-<link rel="stylesheet" crossorigin href="{{asset('js/main-BQhM7myw.css')}}">
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Styles now in SCSS files -->
+    <script type="module" crossorigin src="{{asset('js/vendor-bootstrap-C9iorZI5.js')}}"></script>
+    <script type="module" crossorigin src="{{asset('js/vendor-charts-DGwYAWel.js')}}"></script>
+    <script type="module" crossorigin src="{{asset('js/vendor-ui-CflGdlft.js')}}"></script>
+    <script type="module" crossorigin src="{{asset('js/main-B24LRf0x.js')}}"></script>
+    <script type="module" crossorigin src="{{asset('js/users-DaDyOi2I.js')}}"></script>
+    <link rel="stylesheet" crossorigin href="{{asset('js/main-BQhM7myw.css')}}">
+
+     <!-- sweetalert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>

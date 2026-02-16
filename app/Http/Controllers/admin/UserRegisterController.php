@@ -121,7 +121,7 @@ class UserRegisterController extends Controller{
      * @param send id
      * @return  json response
      */
-    public function UserRemove(Request $r){
+    public function userRemove(Request $r){
         User::where('id', $r->id)->update([
             'status' => User::STATUS_DELETE,
             'deleted_at' => date('Y-m-d H:i:s')
