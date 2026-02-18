@@ -19,8 +19,8 @@
       </td>
     </tr>
     @empty
-    <tr>
-      <td colspan="4" class="text-center">
+      <tr>
+            <td colspan="4" class="text-center text-muted py-4">
         <h3> No permission Available </h3>
       </td>
     </tr>

@@ -17,7 +17,7 @@
 
                 {{-- Settings Parent --}}
             @php
-                $settingsActive = request()->routeIs('view-policy'); 
+                $settingsActive = request()->routeIs('view-policy') || request()->routeIs('view-banner');
             @endphp
             <li class="nav-item">
                 <a class="nav-link {{ $settingsActive ? '' : 'collapsed' }}"
@@ -41,7 +41,13 @@
                                 <span>Policy</span>
                             </a>
                         </li>
-
+                        <li class="nav-item">
+                                <a class="nav-link {{ request()->routeIs('view-banner') ? 'active' : '' }}"
+                                href="{{ route('view-banner') }}">
+                                    <i class="bi bi-image"></i>
+                                    <span>Banner</span>
+                                </a>
+                        </li>
                     </ul>
                 </div>
             </li>

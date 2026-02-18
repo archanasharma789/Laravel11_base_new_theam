@@ -8,6 +8,7 @@ use App\Http\Controllers\admin\RoleController;
 use App\Http\Controllers\admin\RolePermissionController;
 use App\Http\Controllers\admin\AssignRoleController;
 use App\Http\Controllers\admin\PolicyTermsController;
+use App\Http\Controllers\admin\BannerImageController;
 
 Route::get('/', function () {
     return view('welcome');
@@ -47,6 +48,13 @@ Route::group(['prefix' => 'admin'], function () {
         Route::get('policy-search', [PolicyTermsController::class, 'filter'])->name('policy.search');
         Route::get('policy-view-detail/{id}', [PolicyTermsController::class, 'viewDetail'])->name('policy.view.detail');
 
+        //******************************************Banner*********************************************//
+        Route::get('banners', [BannerImageController::class, 'viewBanner'])->name('view-banner');
+        Route::post('banner-add', [BannerImageController::class, 'addBanner'])->name('banner.add');
+        Route::get('banner-remove', [BannerImageController::class, 'bannerRemove'])->name('banner.remove');
+        Route::get('banner-search', [BannerImageController::class, 'bannerFilter'])->name('banner.search');
+        Route::get('banner-update-view', [BannerImageController::class, 'bannerView'])->name('banner.view.update');
+        Route::post('banner-update-data', [BannerImageController::class, 'UpdateBannerData'])->name('banner.update.data');
 
         //******************************************Permission*********************************************//
         Route::get('/permissions', [PermissionController::class,'permissionView'])->name('permission.view');

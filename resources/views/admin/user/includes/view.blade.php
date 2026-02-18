@@ -11,7 +11,7 @@
         </tr>
     </thead>
     <tbody>
-        @foreach ($data as $key=>$value)
+        @forelse ($data as $key=>$value)
             <tr>
                 <td>{{$data->firstItem() + $key}}</td>
                 <td>
@@ -62,7 +62,13 @@
                     </div>
                 </td>
             </tr>
-        @endforeach
+        @empty
+        <tr>
+            <td colspan="4" class="text-center text-muted py-4">
+                No data available
+            </td>
+        </tr>
+    @endforelse
     </tbody>
 </table>
 
