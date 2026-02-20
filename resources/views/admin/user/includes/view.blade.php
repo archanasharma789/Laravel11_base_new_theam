@@ -34,7 +34,7 @@
             <button data-id="{{$value->id}}" class="disable_enable btn btn-danger btn-xs btnn2" onclick="toggleDisableEnable(this)">Inactive</button>
             @endif
                 </td>
-                <td>
+                <td class="position-relative">
                     <div class="dropdown">
                         <button class="btn btn-sm btn-outline-secondary dropdown-toggle" 
                                 type="button" 

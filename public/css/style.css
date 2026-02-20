@@ -14,8 +14,8 @@
 }
 
 .all-btn{
-    background-color: #3e41ee !important;
-    border: 1px solid #3e41ee !important;
+    background-color: #6366f1 !important;
+    border: 1px solid #6366f1 !important;
     color: #fff !important;
      padding: 6px 15px !important;
 }
@@ -30,6 +30,11 @@
     font-size: .75rem !important;
     line-height: 1.5 !important;
     border-radius: .15rem !important;
+    background-color: #6366f1 !important;
+    border: 1px solid #6366f1 !important;
+    color: #fff !important;
+}
+.btnn:hover{
     background-color: #3e41ee !important;
     border: 1px solid #3e41ee !important;
     color: #fff !important;
@@ -45,8 +50,8 @@ button#updateRole {
     font-size: .75rem !important;
     line-height: 1.5 !important;
     border-radius: .15rem !important;
-    background-color: #3e41ee !important;
-    border: 1px solid #3e41ee !important;
+    background-color: #6366f1 !important;
+    border: 1px solid #6366f1 !important;
     color: #fff !important;
 }
 button#updateRole:hover {
@@ -121,6 +126,11 @@ button#updatePRole {
     font-size: .75rem !important;
     line-height: 1.5 !important;
     border-radius: .15rem !important;
+   background-color: #6366f1 !important;
+    border: 1px solid #6366f1 !important;
+    color: #fff !important;
+}
+button#updatePRole:hover{
     background-color: #3e41ee !important;
     border: 1px solid #3e41ee !important;
     color: #fff !important;
@@ -130,6 +140,11 @@ button#updateAssignRole{
     font-size: .75rem !important;
     line-height: 1.5 !important;
     border-radius: .15rem !important;
+    background-color: #6366f1 !important;
+    border: 1px solid #6366f1 !important;
+    color: #fff !important;
+}
+button#updateAssignRole:hover{
     background-color: #3e41ee !important;
     border: 1px solid #3e41ee !important;
     color: #fff !important;
@@ -150,3 +165,19 @@ li.list-group-item.profilee-area {
       min-height: 200px; 
       background-color:var(--bs-body-bg) !important;
   }
+header.admin-header a {
+    text-decoration: none;
+}
+.admin-main div#view {
+    overflow: unset;
+}
+main.admin-main img.cat-images {
+    width: 7%;
+}
+
+@media screen and (max-width: 320px) {
+main.admin-main img.cat-images {
+    width: 10% !important;
+}
+
+}

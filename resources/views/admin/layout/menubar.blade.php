@@ -2,7 +2,7 @@
                 <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
                     <div class="container-fluid">
                         <!-- Logo/Brand -->
-                        <a class="navbar-brand d-flex align-items-center" href="./index.html">
+                        <a class=" d-flex align-items-center" href="./index.html">
                             <img src="{{ asset('images/logo.jpeg') }}" alt="Logo" height="32" class="d-inline-block align-text-top me-2">
                             <h1 class="h4 mb-0 fw-bold text-primary">Logo</h1>
                         </a>
